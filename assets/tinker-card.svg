@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 190" width="920" height="190" role="img" aria-label="Sathwik Tinkering Status Telemetry">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="barGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Monaco, Consolas, monospace; }
+      .barAnim1 { animation: fill1 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both; transform-origin: 198px 0; }
+      .barAnim2 { animation: fill2 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both; transform-origin: 198px 0; }
+      .barAnim3 { animation: fill3 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both; transform-origin: 198px 0; }
+      .barAnim4 { animation: fill4 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.75s both; transform-origin: 198px 0; }
+      @keyframes fill1 { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+      @keyframes fill2 { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+      @keyframes fill3 { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+      @keyframes fill4 { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+
+      .hb {
+        stroke-dasharray: 260;
+        stroke-dashoffset: 260;
+        animation: traceWave 3.6s ease-in-out infinite;
+      }
+      @keyframes traceWave {
+        0% { stroke-dashoffset: 260; opacity: 0.3; }
+        50% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: -260; opacity: 0.3; }
+      }
+      .dotPulse { animation: dp 1.8s ease-in-out infinite; }
+      @keyframes dp { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="918.5" height="188.5" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left Panel: Real-ish funny telemetry -->
+  <text x="28" y="34" fill="#38bdf8" font-size="12" class="mono" font-weight="600">▸ SYSTEM TELEMETRY (totally scientific)</text>
+  <line x1="28" y1="44" x2="430" y2="44" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="28" y="72" fill="#cbd5e1" font-size="12" class="mono">RUST &amp; DAEMONS</text>
+  <rect x="198" y="61" width="200" height="10" rx="5" fill="#1e293b"/>
+  <rect class="barAnim1" x="198" y="61" width="176" height="10" rx="5" fill="url(#barCyan)"/>
+  <text x="408" y="71" fill="#7dd3fc" font-size="11.5" class="mono">88%</text>
+
+  <text x="28" y="102" fill="#cbd5e1" font-size="12" class="mono">LINUX / DNS MESH</text>
+  <rect x="198" y="91" width="200" height="10" rx="5" fill="#1e293b"/>
+  <rect class="barAnim2" x="198" y="91" width="158" height="10" rx="5" fill="url(#barGreen)"/>
+  <text x="408" y="101" fill="#6ee7b7" font-size="11.5" class="mono">79%</text>
+
+  <text x="28" y="132" fill="#cbd5e1" font-size="12" class="mono">HARDWARE &amp; PCB</text>
+  <rect x="198" y="121" width="200" height="10" rx="5" fill="#1e293b"/>
+  <rect class="barAnim3" x="198" y="121" width="142" height="10" rx="5" fill="url(#barCyan)"/>
+  <text x="408" y="131" fill="#7dd3fc" font-size="11.5" class="mono">71%</text>
+
+  <text x="28" y="162" fill="#cbd5e1" font-size="12" class="mono">"JUST ONE MORE TWEAK"</text>
+  <rect x="198" y="151" width="200" height="10" rx="5" fill="#1e293b"/>
+  <rect class="barAnim4" x="198" y="151" width="196" height="10" rx="5" fill="url(#barAmber)"/>
+  <text x="408" y="161" fill="#fcd34d" font-size="11.5" class="mono">98%</text>
+
+  <!-- Divider -->
+  <line x1="464" y1="24" x2="464" y2="166" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Right Panel: Live Heartbeat / Philosophy -->
+  <text x="492" y="34" fill="#34d399" font-size="12" class="mono" font-weight="600">▸ LAB HEARTBEAT</text>
+  <circle class="dotPulse" cx="878" cy="30" r="4" fill="#34d399"/>
+  <line x1="492" y1="44" x2="890" y2="44" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Subtle Waveform Grid -->
+  <path d="M492 92 L542 92 L556 76 L568 108 L582 58 L596 112 L610 92 L668 92 L680 82 L692 102 L704 92 L768 92 L782 68 L796 110 L810 92 L890 92"
+        fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="hb" d="M492 92 L542 92 L556 76 L568 108 L582 58 L596 112 L610 92 L668 92 L680 82 L692 102 L704 92 L768 92 L782 68 L796 110 L810 92 L890 92"
+        fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="492" y="138" fill="#e2e8f0" font-size="12.5" class="mono">"If it works first try, I didn't</text>
+  <text x="492" y="158" fill="#94a3b8" font-size="12.5" class="mono">  trust it — I ran strace anyway."</text>
+</svg>

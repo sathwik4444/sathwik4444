@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="sathwik4444 animated terminal banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1018"/>
+      <stop offset="55%" stop-color="#0f1724"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#34d399" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#10b981" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b1018" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" opacity="0.45"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="920" height="260" rx="14" ry="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+
+      .pulse {
+        animation: pulseGlow 2.6s ease-in-out infinite;
+        transform-origin: center;
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.95; r: 4.5; }
+        50% { opacity: 0.45; r: 6.5; }
+      }
+
+      .orbFloat {
+        animation: floatOrb 10s ease-in-out infinite alternate;
+      }
+      @keyframes floatOrb {
+        0% { transform: translate(0px, 0px); }
+        100% { transform: translate(-26px, 14px); }
+      }
+
+      .scanBar {
+        animation: scanMove 6.5s ease-in-out infinite;
+      }
+      @keyframes scanMove {
+        0%, 100% { transform: translateY(0px); opacity: 0; }
+        15% { opacity: 0.14; }
+        50% { transform: translateY(208px); opacity: 0.10; }
+        85% { opacity: 0; }
+      }
+
+      .sweepLine {
+        stroke-dasharray: 920;
+        stroke-dashoffset: 0;
+        animation: drawLine 2.4s ease-out 1;
+      }
+      @keyframes drawLine {
+        0% { stroke-dashoffset: 920; }
+        100% { stroke-dashoffset: 0; }
+      }
+
+      .fadeIn { opacity: 1; animation: showUp 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+      .d1 { animation-delay: 0.1s; }
+      .d2 { animation-delay: 0.35s; }
+      .d3 { animation-delay: 0.6s; }
+      .d4 { animation-delay: 0.85s; }
+      .d5 { animation-delay: 1.1s; }
+      .d6 { animation-delay: 1.35s; }
+
+      @keyframes showUp {
+        0% { opacity: 0; transform: translateY(5px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+
+      .cursor {
+        animation: blink 1.05s step-end infinite;
+      }
+      @keyframes blink {
+        0%, 50% { opacity: 1; }
+        51%, 100% { opacity: 0; }
+      }
+
+      .ringSpin {
+        transform-origin: 790px 146px;
+        animation: spinSlow 24s linear infinite;
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      .ringSpinRev {
+        transform-origin: 790px 146px;
+        animation: spinRev 18s linear infinite;
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Surface -->
+    <rect width="920" height="260" fill="url(#bgGrad)"/>
+    <rect width="920" height="260" fill="url(#dotGrid)"/>
+
+    <!-- Ambient Soft Orb -->
+    <circle class="orbFloat" cx="810" cy="70" r="170" fill="url(#glowOrb)"/>
+
+    <!-- Subtle Scanline -->
+    <rect class="scanBar" x="0" y="46" width="920" height="28" fill="#38bdf8" opacity="0.06"/>
+
+    <!-- Window Top Chrome -->
+    <rect width="920" height="40" fill="#111827" opacity="0.92"/>
+    <line x1="0" y1="40" x2="920" y2="40" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="24" cy="20" r="5.5" fill="#f87171"/>
+    <circle cx="44" cy="20" r="5.5" fill="#fbbf24"/>
+    <circle cx="64" cy="20" r="5.5" fill="#34d399"/>
+    <text x="460" y="25" text-anchor="middle" fill="#94a3b8" font-size="12.5" class="mono">sathwik@archlinux: ~/tinker-lab — zsh</text>
+
+    <!-- Live Status Pill -->
+    <rect x="782" y="10" width="116" height="20" rx="10" fill="#0f2922" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+    <circle class="pulse" cx="796" cy="20" r="4.5" fill="#34d399"/>
+    <text x="808" y="24" fill="#6ee7b7" font-size="10.5" class="mono" font-weight="600">ONLINE · AUR</text>
+
+    <!-- Accent Underline Sweep -->
+    <line class="sweepLine" x1="0" y1="40" x2="920" y2="40" stroke="url(#accentLine)" stroke-width="1.5"/>
+
+    <!-- Right-side Minimal Orbital Telemetry Graphic -->
+    <g opacity="0.82">
+      <circle cx="790" cy="146" r="64" fill="none" stroke="#1e293b" stroke-width="1"/>
+      <circle class="ringSpin" cx="790" cy="146" r="50" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="18 10 6 12" stroke-opacity="0.55"/>
+      <circle class="ringSpinRev" cx="790" cy="146" r="34" fill="none" stroke="#34d399" stroke-width="1.2" stroke-dasharray="8 8" stroke-opacity="0.55"/>
+      <circle cx="790" cy="146" r="4" fill="#38bdf8"/>
+      <!-- Arch-inspired clean glyph inside -->
+      <path d="M790 124 L804 162 L796 157 Q790 153 784 157 L776 162 Z" fill="none" stroke="#e2e8f0" stroke-width="1.4" stroke-linejoin="round" opacity="0.85"/>
+      <text x="790" y="226" text-anchor="middle" fill="#64748b" font-size="10.5" class="mono">SYS::BLIXOR-EDGE</text>
+    </g>
+
+    <!-- Left Content: Clean Headline + Witty Boot Sequence -->
+    <g class="fadeIn d1">
+      <text x="38" y="88" fill="#38bdf8" font-size="13.5" class="mono">❯ ./boot --human --no-sleep</text>
+    </g>
+
+    <g class="fadeIn d2">
+      <text x="38" y="128" fill="#f1f5f9" font-size="34" font-weight="700" class="sans" letter-spacing="-0.6">Sathwik Inteti</text>
+      <text x="278" y="128" fill="#64748b" font-size="17" class="mono">@sathwik4444</text>
+    </g>
+
+    <g class="fadeIn d3">
+      <text x="38" y="156" fill="#cbd5e1" font-size="14.5" class="sans">Systems Architect · Rust &amp; Linux Tinkerer · Official Arch Linux AUR Maintainer</text>
+    </g>
+
+    <g class="fadeIn d4">
+      <text x="38" y="188" fill="#34d399" font-size="12.5" class="mono">[  OK  ]</text>
+      <text x="112" y="188" fill="#94a3b8" font-size="12.5" class="mono">Mounted Wayland RGB, Tailscale DNS mesh &amp; caffeine.service</text>
+    </g>
+
+    <g class="fadeIn d5">
+      <text x="38" y="210" fill="#fbbf24" font-size="12.5" class="mono">[ WARN ]</text>
+      <text x="112" y="210" fill="#94a3b8" font-size="12.5" class="mono">Found 13 private experiments. Definitely not over-engineering.</text>
+    </g>
+
+    <g class="fadeIn d6">
+      <text x="38" y="236" fill="#38bdf8" font-size="12.5" class="mono">❯ ready to break things responsibly</text>
+      <rect class="cursor" x="310" y="224" width="8" height="14" rx="1" fill="#38bdf8"/>
+    </g>
+
+    <!-- Subtle Outer Border -->
+    <rect x="0.75" y="0.75" width="918.5" height="258.5" rx="13.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>
