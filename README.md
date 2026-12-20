@@ -1,137 +1,103 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="sathwik4444 animated terminal banner" width="100%" />
+  <img src="./assets/hero.svg" alt="Sathwik Inteti — Systems Architect" width="100%" />
 </div>
 
 <div align="center">
   <br />
-  <a href="https://sathwik4444.github.io/SERVER-LINKS/">
-    <img src="https://img.shields.io/badge/Blixor_Cloud-Portal-0ea5e9?style=flat-square&logo=cloudflare&logoColor=white" alt="Blixor Cloud" />
-  </a>
   <a href="https://www.linkedin.com/in/sathwikinteti">
-    <img src="https://img.shields.io/badge/LinkedIn-sathwikinteti-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-sathwikinteti-161b22?style=flat-square&logo=linkedin&logoColor=c9d1d9&labelColor=0d1117" alt="LinkedIn" />
   </a>
   <a href="https://www.youtube.com/@blixorealm">
-    <img src="https://img.shields.io/badge/YouTube-@blixorealm-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" />
+    <img src="https://img.shields.io/badge/YouTube-@blixorealm-161b22?style=flat-square&logo=youtube&logoColor=c9d1d9&labelColor=0d1117" alt="YouTube" />
   </a>
   <a href="https://www.instagram.com/blixorrealm">
-    <img src="https://img.shields.io/badge/Instagram-blixorrealm-ec4899?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-blixorrealm-161b22?style=flat-square&logo=instagram&logoColor=c9d1d9&labelColor=0d1117" alt="Instagram" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=sathwik4444&style=flat-square&color=10b981&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="https://sathwik4444.github.io/SERVER-LINKS/">
+    <img src="https://img.shields.io/badge/Infrastructure-Blixor_Portal-161b22?style=flat-square&logo=cloudflare&logoColor=58a6ff&labelColor=0d1117" alt="Blixor Portal" />
+  </a>
 </div>
 
 <br />
 
-I build low-level Linux tooling, self-hosted cloud infrastructure, Rust daemons, and hardware prototypes — mostly because *"there's probably a simpler way, let me rewrite it in Rust"* is a lifestyle choice.
-
-- **Day job:** Turning caffeine into daemons, DNS failovers, and Arch Linux **AUR** packages.
-- **Side quest:** Running **Blixor Edge Cluster** (private cloud, remote IDE, ESP32/PCB experiments).
-- **Bug policy:** It's not a bug, it's an *undocumented kernel feature*.
+I design and maintain **low-level Linux software**, **resilient self-hosted networking**, **Rust system daemons**, and **embedded hardware prototypes**. As an **Official Arch Linux AUR Maintainer**, I focus on reliable, minimal tooling that runs close to the metal.
 
 <br />
 
 <div align="center">
-  <img src="./assets/tinker-card.svg" alt="System telemetry and lab heartbeat" width="100%" />
+  <img src="./assets/architecture.svg" alt="Engineering stack and systems architecture" width="100%" />
 </div>
 
 <br />
 
-### Featured Public Builds
+### Selected Public Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/sathwik4444/aerosync">aerosync</a></strong> <code>Rust</code> · ★ 4<br />
-      <sub>Real-time Wayland RGB sync daemon for ASUS Aura keyboards on Linux. Because static rainbow keys are for cowards.</sub>
+      <strong><a href="https://github.com/sathwik4444/aerosync">aerosync</a></strong><br />
+      <code>Rust</code> · <code>MIT</code> · ★ 4<br /><br />
+      <sub>Real-time Wayland RGB synchronization daemon for ASUS Aura keyboards on Linux using PipeWire and GStreamer.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/sathwik4444/MESHGUARD">MESHGUARD</a></strong> <code>Shell</code> · <code>MIT</code><br />
-      <sub>Automated Linux DNS mesh &amp; resilient AdGuard failover over Tailscale for Arch, Ubuntu &amp; Fedora.</sub>
+      <strong><a href="https://github.com/sathwik4444/MESHGUARD">MESHGUARD</a></strong><br />
+      <code>Shell</code> · <code>MIT</code> · Arch / Ubuntu / Fedora<br /><br />
+      <sub>Automated Linux DNS mesh and resilient AdGuard Home failover over Tailscale for self-hosted networks.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/sathwik4444/server-landing-page">server-landing-page</a></strong> <code>React · WebGL</code> · ★ 1<br />
-      <sub>Self-hosted server portal with dynamic service discovery for private cloud storage &amp; remote dev.</sub>
+      <strong><a href="https://github.com/sathwik4444/server-landing-page">server-landing-page</a></strong><br />
+      <code>React · WebGL · Linux</code> · ★ 1<br /><br />
+      <sub>Self-hosted portal with dynamic service discovery for private cloud storage and remote development environments.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/sathwik4444/SERVER-LINKS">SERVER-LINKS</a></strong> <code>Live Portal</code> · ★ 2<br />
-      <sub>Blixor Cloud edge hub for OwnDrive storage and sandboxed VS Code Web IDE. <a href="https://sathwik4444.github.io/SERVER-LINKS/">Open live ↗</a></sub>
+      <strong><a href="https://github.com/sathwik4444/SERVER-LINKS">SERVER-LINKS</a></strong><br />
+      <code>Live Portal</code> · ★ 2<br /><br />
+      <sub>Dedicated access portal for OwnDrive storage and sandboxed VS Code Web IDE. <a href="https://sathwik4444.github.io/SERVER-LINKS/">Launch portal ↗</a></sub>
     </td>
   </tr>
 </table>
 
 <br />
 
-### Interactive Terminal (click to expand)
-
 <details>
-<summary><b><code>$ ls -la ~/stack</code> — Languages, Infra &amp; Hardware</b></summary>
+<summary><b>Private Engineering Index</b> <sub>— summary of active non-public systems</sub></summary>
 <br />
 
-| Layer | Tools |
-| :--- | :--- |
-| **Systems** | `Rust` · `Linux` · `Arch Linux / AUR` · `Wayland` · `PipeWire` · `GStreamer` |
-| **Networking & Cloud** | `Tailscale` · `AdGuard Home` · `Shell / Bash` · `Cloudflare Edge` · `Self-Hosting` |
-| **Apps & Web** | `Python` · `Kotlin` · `React` · `WebGL` · `HTML/CSS` |
-| **Hardware & IoT** | `ESP32-S3` · `PCB Design` · `Sensors & Monitoring` |
-
-</details>
-
-<details>
-<summary><b><code>$ cat ~/lab/secret-projects.log</code> — What's Behind the 13 Private Repos</b></summary>
-<br />
-
-- **`blixor-cluster`** (`Rust`) — Custom edge daemons (`blixord`, `blixor-collect`, `blixor-su`), deploy automation & architecture logs.
-- **`AERO`** (`Rust`) — Active core systems project (pushed frequently, heavily caffeinated).
-- **`AQUA-POND-MONITORING`** (`Python`) — Smart monitoring pipeline for aquaculture telemetry.
-- **`BLIXOR-ESP32S3` & `PCB-ESPLORA`** (`Python` / Hardware) — Wireless communication PCB design & ESP32-S3 firmware experiments.
-- **`BLIXOR-CORE` / `BLIXOR-ADMIN`** (`Kotlin`) — Companion Android/admin ecosystem apps.
-- **`server-0` & `server-1`** (`Shell`) — Multi-node homelab provisioning & ops scripts.
-
-</details>
-
-<details>
-<summary><b><code>$ sudo cat /etc/sathwik.conf</code> — Do Not Open (Obviously You Will)</b></summary>
-<br />
-
-```toml
-[developer]
-os = "Arch Linux (btw)"
-sleep_schedule = "undefined"
-tabs_open = 47
-will_refactor_later = false
-
-[mantras]
-1 = "Works on my machine — shipping my machine."
-2 = "It's always DNS."
-3 = "One quick config tweak -> 4 hours later -> custom Rust daemon."
-```
+| System | Domain | Stack | Summary |
+| :--- | :--- | :--- | :--- |
+| **`blixor-cluster`** | Edge Infra | `Rust` | Custom daemons (`blixord`, `blixor-collect`, `blixor-su`), deployment automation & architecture logs |
+| **`AERO`** | Systems | `Rust` | Core systems tooling and active low-level runtime development |
+| **`AQUA-POND-MONITORING`** | Telemetry | `Python` | Automated environmental sensor monitoring pipeline |
+| **`BLIXOR-ESP32S3` / `PCB-ESPLORA`** | Hardware | `PCB · Python` | Wireless communication PCB design and ESP32-S3 firmware prototypes |
+| **`BLIXOR-CORE` / `BLIXOR-ADMIN`** | Mobile | `Kotlin` | Companion client and administrative control-plane apps |
+| **`server-0` / `server-1`** | Operations | `Shell` | Multi-node Linux homelab provisioning and hardening scripts |
 
 </details>
 
 <br />
 
-### Live Contribution Snake
+### Activity & Metrics
+
+<div align="center">
+  <img src="./assets/metrics.svg" alt="Live GitHub Metrics" width="100%" />
+</div>
+
+<br />
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathwik4444/sathwik4444/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sathwik4444/sathwik4444/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/sathwik4444/sathwik4444/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <img alt="Contribution activity snake" src="https://raw.githubusercontent.com/sathwik4444/sathwik4444/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
 <br />
 
-### Live GitHub Stats
+---
 
-<div align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=sathwik4444&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=cbd5e1" alt="GitHub Stats" />
-  <img height="158" src="https://streak-stats.demolab.com/?user=sathwik4444&hide_border=true&background=0d1117&stroke=1e293b&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&sideLabels=94a3b8&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=64748b" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/footer.svg" alt="Animated footer wave" width="100%" />
-</div>
+<p align="center">
+  <sub>Sathwik Inteti · <code>sathwik4444</code> · Built on Arch Linux — <em>if it works on the first try, check the logs twice.</em></sub>
+</p>
