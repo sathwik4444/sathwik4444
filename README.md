@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Sathwik Inteti — Systems Architect" width="100%" />
+  <img src="./assets/hero.svg" alt="Sathwik Inteti — Linux systems, Rust, and self-hosted infrastructure" width="100%" />
 </div>
 
 <div align="center">
