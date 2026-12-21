@@ -61,10 +61,6 @@ Arch Linux AUR maintainer. I work on **Linux systems**, **Rust software**, **sel
 
 <br />
 
-<div align="center">
-  <img src="./assets/metrics.svg" alt="Index of four selected public projects" width="100%" />
-</div>
-
 <br />
 
 <p align="center">
