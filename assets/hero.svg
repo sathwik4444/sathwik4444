@@ -64,8 +64,8 @@
         </g>
       </g>
 
-      <path d="M0 183H330" stroke="#aaa58f"/>
-      <text x="0" y="201" fill="#73796e" font-size="9" class="mono" letter-spacing="1.1">BUILD  /  DEBUG  /  MAINTAIN</text>
+      <path d="M0 175H330" stroke="#aaa58f"/>
+      <text x="0" y="193" fill="#73796e" font-size="9" class="mono" letter-spacing="1.1">BUILD  /  DEBUG  /  MAINTAIN</text>
       <text x="330" y="201" text-anchor="end" fill="#9a6049" font-size="9" class="mono">PLATE 001</text>
     </g>
     <rect x=".5" y=".5" width="919" height="237" rx="9.5" fill="none" stroke="#315c4b" stroke-opacity=".32"/>
