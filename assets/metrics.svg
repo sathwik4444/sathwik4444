@@ -14,7 +14,7 @@
   <!-- Left: Verified Activity Stats -->
   <text x="28" y="30" fill="#8b949e" font-size="10.5" class="mono" letter-spacing="1.2">GITHUB METRICS  /  LIVE SNAPSHOT</text>
 
-  <text x="28" y="72" fill="#f0f6fc" font-size="26" font-weight="700" class="sans">1,200</text>
+  <text x="28" y="72" fill="#f0f6fc" font-size="26" font-weight="700" class="sans">1,201</text>
   <text x="28" y="90" fill="#8b949e" font-size="11" class="mono">contributions (12m)</text>
 
   <text x="192" y="72" fill="#f0f6fc" font-size="26" font-weight="700" class="sans">5</text>
@@ -24,7 +24,7 @@
   <text x="334" y="90" fill="#8b949e" font-size="11" class="mono">public stars</text>
 
   <line x1="28" y1="108" x2="438" y2="108" stroke="#21262d" stroke-width="1"/>
-  <text x="28" y="130" fill="#8b949e" font-size="11" class="mono">Commits: <tspan fill="#c9d1d9">772 public</tspan>  ·  <tspan fill="#c9d1d9">423 private</tspan>  ·  Followers: <tspan fill="#c9d1d9">19</tspan></text>
+  <text x="28" y="130" fill="#8b949e" font-size="11" class="mono">Commits: <tspan fill="#c9d1d9">773 public</tspan>  ·  <tspan fill="#c9d1d9">423 private</tspan>  ·  Followers: <tspan fill="#c9d1d9">19</tspan></text>
 
   <!-- Divider -->
   <line x1="464" y1="24" x2="464" y2="148" stroke="#21262d" stroke-width="1"/>
