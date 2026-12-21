@@ -1,85 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 236" width="920" height="236" role="img" aria-labelledby="title desc">
-  <title id="title">Sathwik Inteti — Linux systems and infrastructure</title>
-  <desc id="desc">A dark ink and warm ivory profile banner with a simple connected systems diagram.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 238" width="920" height="238" role="img" aria-labelledby="title desc">
+  <title id="title">Sathwik Inteti — Linux systems engineering</title>
+  <desc id="desc">An engineering field-note style profile banner with a hand-drawn network diagram.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#111b26"/>
-      <stop offset="0.58" stop-color="#142633"/>
-      <stop offset="1" stop-color="#182b35"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="83%" cy="48%" r="54%">
-      <stop offset="0" stop-color="#2d7774" stop-opacity=".34"/>
-      <stop offset="1" stop-color="#142633" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#f2aa68"/>
-      <stop offset="1" stop-color="#f3c982"/>
-    </linearGradient>
-    <pattern id="grainGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#d8e4df" stroke-opacity=".045" stroke-width="1"/>
+    <pattern id="paperGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#28473c" stroke-opacity=".055" stroke-width=".8"/>
     </pattern>
-    <clipPath id="round">
-      <rect width="920" height="236" rx="14"/>
-    </clipPath>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f0e4"/>
+      <stop offset="1" stop-color="#e9e4d5"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="920" height="238" rx="10"/></clipPath>
     <style>
       .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
-      .route { stroke-dasharray: 5 11; animation: travel 7s linear infinite; }
-      .route2 { stroke-dasharray: 3 14; animation: travel 9s linear infinite reverse; }
-      .beacon { transform-box: fill-box; transform-origin: center; animation: breathe 3.2s ease-in-out infinite; }
-      @keyframes travel { to { stroke-dashoffset: -128; } }
-      @keyframes breathe { 0%,100% { opacity: .58; } 50% { opacity: 1; } }
-      @media (prefers-reduced-motion: reduce) { .route,.route2,.beacon { animation: none; } }
+      .trace { stroke-dasharray: 3 9; animation: trace 11s linear infinite; }
+      @keyframes trace { to { stroke-dashoffset: -120; } }
+      @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
     </style>
   </defs>
-
-  <g clip-path="url(#round)">
-    <rect width="920" height="236" fill="url(#bg)"/>
-    <rect width="920" height="236" fill="url(#grainGrid)"/>
-    <rect width="920" height="236" fill="url(#glow)"/>
-    <path d="M0 13H920" stroke="url(#accent)" stroke-width="2" opacity=".9"/>
+  <g clip-path="url(#frame)">
+    <rect width="920" height="238" fill="url(#paper)"/>
+    <rect width="920" height="238" fill="url(#paperGrid)"/>
+    <path d="M0 12H920" stroke="#315c4b" stroke-width="3"/>
+    <path d="M0 14H920" stroke="#c76543" stroke-width=".8" opacity=".85"/>
 
     <g class="sans">
-      <text x="48" y="53" fill="#9eb3b3" font-size="10.5" font-weight="600" letter-spacing="2.1">SATHWIK INTETI  /  ENGINEERING</text>
-      <text x="46" y="112" fill="#f5f0e6" font-size="48" font-weight="650" letter-spacing="-1.8">Systems that</text>
-      <text x="46" y="162" fill="#f5f0e6" font-size="48" font-weight="650" letter-spacing="-1.8">stay running.</text>
-      <rect x="49" y="183" width="34" height="3" rx="1.5" fill="url(#accent)"/>
-      <text x="96" y="190" fill="#d1d8d1" font-size="13.5" letter-spacing=".15">Linux systems  ·  Rust  ·  Self-hosted infrastructure</text>
-      <text x="49" y="218" fill="#8ca3a3" font-size="10.5" class="mono" letter-spacing=".45">ARCH LINUX AUR MAINTAINER  /  @sathwik4444</text>
+      <text x="48" y="54" fill="#466a57" font-size="10" font-weight="700" letter-spacing="2.1">FIELD NOTES  /  LINUX &amp; SYSTEMS</text>
+      <text x="46" y="119" fill="#1e3029" font-size="52" font-weight="650" letter-spacing="-2.4">Sathwik Inteti</text>
+      <path d="M49 140H378" stroke="#c76543" stroke-width="2"/>
+      <text x="49" y="170" fill="#30483d" font-size="16" font-weight="550">Arch Linux AUR Maintainer</text>
+      <text x="49" y="198" fill="#59675e" font-size="13.5">Rust  /  Linux  /  Networking  /  Embedded</text>
+      <text x="49" y="220" fill="#7a7e70" font-size="9.5" class="mono" letter-spacing="1.2">SATHWIK4444   ·   SYSTEMS ENGINEERING</text>
     </g>
 
-    <g transform="translate(590 31)">
-      <text x="0" y="11" fill="#8ca3a3" font-size="9.5" class="mono" letter-spacing="1.7">A SMALL SYSTEMS MAP</text>
-      <path d="M35 74H265M145 74V145M265 74V145M35 74V145" fill="none" stroke="#94aaa5" stroke-opacity=".23" stroke-width="1.2"/>
-      <path class="route" d="M35 74H265M145 74V145M265 74V145M35 74V145" fill="none" stroke="#65d2bd" stroke-opacity=".9" stroke-width="1.7"/>
-      <path d="M35 74L82 43H216L265 74" fill="none" stroke="#f2aa68" stroke-opacity=".45" stroke-width="1"/>
+    <path d="M475 35V203" stroke="#a8a38e" stroke-width="1"/>
+    <g transform="translate(508 38)">
+      <text x="0" y="10" fill="#727969" font-size="9.5" class="mono" letter-spacing="1.5">01  /  A WORKING MAP</text>
+
+      <path d="M48 64H170M170 64H294M170 64V143M48 64V143M294 64V143" fill="none" stroke="#57715f" stroke-width="1.3"/>
+      <path class="trace" d="M48 64H170M170 64H294M170 64V143M48 64V143M294 64V143" fill="none" stroke="#bd6242" stroke-width="1.8"/>
+      <circle cx="170" cy="64" r="4" fill="#c76543"/>
+      <circle cx="48" cy="64" r="3" fill="#315c4b"/>
+      <circle cx="294" cy="64" r="3" fill="#315c4b"/>
+
       <g class="sans" text-anchor="middle">
-        <g transform="translate(35 74)">
-          <circle r="21" fill="#203840" stroke="#5ac8b6" stroke-opacity=".75"/>
-          <path d="M-7 4h14M-5 0h10M-3-4h6" stroke="#dff3e8" stroke-width="1.5" stroke-linecap="round"/>
-          <text y="42" fill="#e5e6d8" font-size="10.5">EDGE</text>
-          <text y="57" fill="#8ca3a3" font-size="8.5" class="mono">hardware</text>
+        <g transform="translate(48 64)">
+          <rect x="-39" y="-20" width="78" height="39" rx="4" fill="#f7f4ea" stroke="#789080"/>
+          <text y="-3" fill="#315c4b" font-size="9" class="mono">01</text>
+          <text y="11" fill="#253b31" font-size="10.5" font-weight="600">HARDWARE</text>
+          <text y="98" fill="#6b7469" font-size="9.5" class="mono">ESP32 · sensors</text>
         </g>
-        <g transform="translate(145 74)">
-          <circle r="24" fill="#213940" stroke="#f2aa68" stroke-width="1.4"/>
-          <path d="M-9 7L0-10 9 7M-5 2H5" fill="none" stroke="#f5f0e6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <text y="45" fill="#e5e6d8" font-size="10.5">SYSTEMS</text>
-          <text y="60" fill="#8ca3a3" font-size="8.5" class="mono">Linux · Rust</text>
+        <g transform="translate(170 64)">
+          <rect x="-44" y="-23" width="88" height="45" rx="4" fill="#315c4b"/>
+          <text y="-4" fill="#e9c78c" font-size="9" class="mono">02</text>
+          <text y="11" fill="#f4f0e4" font-size="11" font-weight="650">LINUX</text>
+          <text y="98" fill="#6b7469" font-size="9.5" class="mono">Rust · daemons</text>
         </g>
-        <g transform="translate(265 74)">
-          <circle r="21" fill="#203840" stroke="#5ac8b6" stroke-opacity=".75"/>
-          <circle r="8" fill="none" stroke="#dff3e8" stroke-width="1.4"/>
-          <circle r="2" fill="#f2aa68"/>
-          <text y="42" fill="#e5e6d8" font-size="10.5">NETWORK</text>
-          <text y="57" fill="#8ca3a3" font-size="8.5" class="mono">mesh · services</text>
+        <g transform="translate(294 64)">
+          <rect x="-40" y="-20" width="80" height="39" rx="4" fill="#f7f4ea" stroke="#789080"/>
+          <text y="-3" fill="#315c4b" font-size="9" class="mono">03</text>
+          <text y="11" fill="#253b31" font-size="10.5" font-weight="600">NETWORK</text>
+          <text y="98" fill="#6b7469" font-size="9.5" class="mono">mesh · services</text>
         </g>
       </g>
-      <circle class="beacon" cx="35" cy="74" r="3" fill="#f2aa68"/>
-      <circle class="beacon" cx="145" cy="74" r="3" fill="#65d2bd" style="animation-delay:-1.1s"/>
-      <circle class="beacon" cx="265" cy="74" r="3" fill="#f2aa68" style="animation-delay:-2s"/>
-      <path d="M0 177H300" stroke="#d1d8d1" stroke-opacity=".15"/>
-      <text x="0" y="198" fill="#90a5a2" font-size="9.5" class="mono" letter-spacing=".5">DESIGN  /  BUILD  /  OPERATE</text>
+
+      <path d="M0 183H330" stroke="#aaa58f"/>
+      <text x="0" y="201" fill="#73796e" font-size="9" class="mono" letter-spacing="1.1">BUILD  /  DEBUG  /  MAINTAIN</text>
+      <text x="330" y="201" text-anchor="end" fill="#9a6049" font-size="9" class="mono">PLATE 001</text>
     </g>
-    <rect x=".5" y=".5" width="919" height="235" rx="13.5" fill="none" stroke="#b4c8bd" stroke-opacity=".19"/>
+    <rect x=".5" y=".5" width="919" height="237" rx="9.5" fill="none" stroke="#315c4b" stroke-opacity=".32"/>
   </g>
 </svg>
